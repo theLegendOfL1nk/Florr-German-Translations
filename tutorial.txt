@@ -1,0 +1,8 @@
+Tutorial/Start=<s val="1.5">Anleitung</s><n/><n/>Du scheinst neu hier zu sein, lass uns die Grundlagen durchgehen.<n/>Klicke auf {#UI/Title/Ready} um zu beginnen.
+Tutorial/End=<s val="1.5">Anleitung</s><n/><n/>Das war's!
+Remember to use the inventory to equip and unequip petals.<n/>You can click a petal to equip/unequip it.<n/><n/>Keep expanding your petal collection and good luck!
+Tutorial/MustBeAlive=Du musst am Leben sein, um in der Anleitung fortzufahren.
+Tutorial/MustBeInGame=Du musst für diesen Teil der Anleitung im Spiel sein, klicke einfach auf den großen grünen {#UI/Title/Ready} Knopf.
+Tutorial/MustLeaveGame=Um fortzufahren, verlasse dieses Spiel, indem du auf den Abbruch-Knopf oben links klickst.
+Tutorial/Next=Weiter
+Tutorial/Done=Fertig

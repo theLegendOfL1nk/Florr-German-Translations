@@ -1,0 +1,410 @@
+ The format for this file is different
+# Date on a line by itself, then all entries for that date are prefixed by a TAB character.
+Februar 23. 2025
+	- Fabrik hinzugefügt. Es müssen noch mehr Dinge hinzugefügt werden, aber es ist an einem Punkt, an dem Spieler anfangen können, es zu spielen.
+Februar 6. 2025
+	- Eier lassen jetzt erst dann Mobs spawnen, wenn sie kaputtgehen.
+	- Sandsturm geht jetzt durch Nicht-Blumen-Entitäten hindurch (verursacht aber weiterhin normalen Schaden).
+
+Januar 16. 2025
+	- Mobile Version hat jetzt Lade-Outs.
+	- Halte X und du kannst die Lade-Outs wechseln, indem du auf die sekundären Blütenblatt-Slots tippst.
+	- Jedes Lade-Out verwendet das erste Blütenblatt im Lade-Out als sein Symbol.
+	- Ein Lade-Out auf einer Tastatur wird geladen, indem L+Zahl oder K+Zahl für den zweiten Satz an Lade-Outs gehalten wird.
+	- Das Standardverhalten, wann Lade-Outs gespeichert werden, wurde geändert. Bei aktiviertem Auto-Speichern werden sie immer dann gespeichert, wenn Lade-Outs gewechselt werden.
+	- Wenn deaktiviert, musst du O drücken, um das aktuelle Lade-Out zu speichern.
+
+Januar 9. 2025
+	- Verlangsamungen wurden überarbeitet.
+	- Jetzt hängt ihre Effektivität von der Seltenheit des Mobs und des Blütenblatts ab.
+	- Yggdrasil wendet jetzt eine 30-sekündige Abklingzeit auf die wiederbelebte Blume an, die verhindert, dass sie in dieser Zeit erneut wiederbelebt wird.
+	- Aggressive und semi-aggressive Mobs laufen weg, wenn sie von einer Entität angegriffen werden, die sie nicht zurück angreifen können (hinter einer Wand, unter der Erde, etc.).
+	- Einige Verbesserungen der Todes-Benutzeroberfläche.
+
+Dezember 25. 2024
+	- Als kleiner Rückblick wird die Garten-Karte für ein paar Tage etwas sein, das ein wenig bekannt vorkommen könnte.
+Dezember 16. 2024
+	- Mana-Gewinn & -Kosten wurden überarbeitet, um bei höheren Seltenheiten zu skalieren.
+Dezember 5. 2024
+	- Ein paar weitere Blütenblätter wurden hinzugefügt und so Zeug.
+Juni 2. 2024
+	- Talente können jetzt unbegrenzt oft und ohne Verzögerung kostenlos zurückgesetzt werden.
+Mai 30. 2024
+	- Du kannst jetzt genau steuern, wie schnell/langsam du Blütenblätter rotieren lassen willst.
+	- Die langsamste Geschwindigkeit beträgt 30% der maximalen Geschwindigkeit.
+
+Mai 22. 2024
+	- Das Wiedererscheinen löscht jetzt den an Mobs verursachten Schadenswert für die Zwecke des Beutefalls.
+	- Dies gilt nicht für das Wiederbelebtwerden.
+	- Fertigungs-Talente wurden entfernt.
+Mai 11. 2024
+	- Es wurden einige Änderungen an der Speicherung von Errungenschaften vorgenommen, was bedeutet, dass ein paar Errungenschaften zurückgesetzt wurden.
+	- Aufgrund dieser Änderungen ist jetzt jedoch garantiert, dass eine Errungenschaft, sobald sie abgeschlossen wurde, abgeschlossen bleibt, auch wenn sich ihre Anforderungen ändern.
+Mai 8. 2024
+	- Die Level-Anforderungen wurden verdoppelt, was bedeutet, dass dein Level wahrscheinlich halbiert wurde.
+	- Errungenschaften wurden hinzugefügt. Sie geben TP, die die verlorenen durch die verlorenen Levels ersetzen.
+	- Weitere Errungenschaften werden bald hinzugefügt.
+
+April 21. 2024
+	- Absorbieren wurde entfernt.
+	- Das Salvaging-Talent wurde entfernt.
+April 20. 2024
+	- Das Zerstören von Mobs gibt jetzt Erfahrung.
+	- Die Fähigkeit, Blütenblätter zu absorbieren, wird in einem zukünftigen Update entfernt.
+April 12. 2024
+	- Die Drop-Raten für Ultra+ Mobs wurden angepasst.
+	- Ein paar kleine Karten-Änderungen.
+April 3. 2024
+	- Wir haben tägliche Herausforderungen hinzugefügt. Du musst jetzt jeden Tag bestimmte Mobs zerstören, um Sterne zu verdienen.
+	- Sterne werden nicht mehr passiv gewährt, während du spielst.
+
+April 1. 2024
+	- Werbung ist jetzt für alle deaktiviert.
+	- Du verdienst trotzdem Sterne, als hättest du sie angesehen.
+
+Januar 17. 2024
+	- Fertigungs-Talente sind jetzt billiger.
+	- Die Verzögerung beim Talent-Reset hängt jetzt vom Spieler-Level ab (2 + Level/3).
+	- Die Talent-Reset-Abklingzeit von jedem wurde zurückgesetzt.
+
+Januar 14. 2024
+	- Die Tasten zum Speichern/Wiederherstellen von Lade-Outs wurden geändert.
+	- L+Zahl lädt ein bestimmtes Lade-Out, und L+Umschalt+Zahl speichert das aktuelle Lade-Out.
+
+Januar 11. 2024
+	- Spieler-Kollisionen wurden in den meisten Fällen wieder aktiviert.
+Januar 5. 2024
+	- Ultras können jetzt überall spawnen, wo andere Mobs spawnen können (viel wahrscheinlicher in Zonen mit hoher Seltenheit).
+	- Es kann trotzdem nur ein Ultra von jedem Typ gleichzeitig in der Welt geben.
+	- Es gibt immer noch einen globalen Pro-Welt-Timer, der verhindert, dass sie zu oft wieder erscheinen.
+	- Super Mobs spawnen nicht mehr wahrscheinlicher, je länger ein Ultra Mob ungetötet geblieben ist.
+	- Gift von verschiedenen Spielern gegen denselben Mob stapelt sich jetzt.
+Januar 4. 2024
+	- Die Progression im frühen bis mittleren Spiel wurde erheblich angepasst.
+	- Mythic-Mobs sollten jetzt etwas schneller wieder erscheinen.
+	- Dies sollte hauptsächlich Bereiche betreffen, die voller Spieler waren, die sie gejagt haben.
+	- Die Raketen-Lebenspunkte von Mobs skalieren jetzt wie Blütenblatt-Lebenspunkte anstatt Mob-Lebenspunkte.
+	- Ihre Grund-Lebenspunkte wurden zur Kompensation gebufft.
+
+Januar 1. 2024
+	- Ultra (aber nicht Super) Mob-Drops wurden ungefähr verdoppelt.
+	- Ultra+ Spawn-Frequenz ist wieder auf dem Stand vor dem Update vom 25. Dezember.
+
+Dezember 30. 2023
+	- Die meisten Ultra+ Mobs haben jetzt doppelte HP.
+Dezember 29. 2023
+	- Wir haben eine grundlegende Gilden-Funktionalität hinzugefügt, die bald erweitert wird. Sie ist derzeit nur über Chat-Befehle zugänglich.
+Dezember 25. 2023
+	- Ultras sollten jetzt doppelt so schnell wieder erscheinen.
+	- Die Super-Chance wurde halbiert, so dass es zu ungefähr der gleichen Frequenz wie zuvor führen sollte.
+Dezember 13. 2023
+	- Nicht-passive Blütenblätter sind jetzt in Centralia und Ellne deaktiviert, um Lag zu verhindern.
+Dezember 9. 2023
+	- Die zum Levelaufstieg benötigte XP ist jetzt eine rundere Zahl.
+	- Dies könnte dazu führen, dass einige Spieler Level gewinnen oder verlieren, da sie neu berechnet wurden.
+Dezember 8. 2023
+	- Fähigkeiten werden jetzt Talente genannt.
+	- Das Glück-Talent wurde wieder aktiviert.
+	- Talente können nicht mehr durch das Opfern von Levels zurückgesetzt werden.
+	- Talente können jetzt alle 30 Tage kostenlos zurückgesetzt werden.
+Dezember 2. 2023
+	- Wir passen die Preise einiger Blütenblätter im Shop an, um ihrer Seltenheit ordnungsgemäß Rechnung zu tragen.
+	- Vorerst geben wir einen 50% Rabatt auf alles.
+Juli 3. 2023
+	- Supers spawnen jetzt wahrscheinlicher für Mobs, deren Ultras nicht sehr oft zerstört werden.
+Juni 27. 2023
+	- Wir fügen langsam jedem Ultra+ Mob Spezial-Moves hinzu.
+	- Bisher haben Sandsturm und Shell neue Moves bekommen, und weitere werden folgen.
+Mai 9. 2023
+	- Heilung um 50% gebufft (jetzt ist es etwa -25% von vor dem 1. Mai).
+	- Ultra/Super Heilung & Gesundheits-Blütenblätter skalieren jetzt ein bisschen weniger.
+Mai 3. 2023
+	- Ultras spawnen jetzt etwa 10x häufiger, mit 3-4x niedrigerer Drop-Rate.
+Mai 1. 2023
+	- Die Karte hat jetzt ein paar neue Bereiche zum Erkunden!
+	- Es ist noch eine Arbeit im Gange, weitere Bereiche werden irgendwann kommen.
+	- Alle Heilung wurde um 50% generft.
+	- Einige andere Änderungen, die ich vergessen habe.
+
+März 17. 2023
+	- PvP ist zurück!
+	- Der Eingang befindet sich auf der Ostseite von Centralia.
+	- Arenen sind in 3 Schwierigkeitsgrade unterteilt: Common-Epic, Legendary-Mythic, Ultra-Super.
+	- Du betrittst die Arena, die dem seltensten Blütenblatt entspricht, das du ausgerüstet hast.
+	- Du kannst dein Lade-Out in der Arena nicht ändern.
+
+März 3. 2023
+	- Super Mob-Spawns werden jetzt allen Spielern auf allen Karten in der Region angekündigt.
+März 2. 2023
+	- Ein neuer Abschnitt wurde zu Centralia Fields hinzugefügt.
+
+Februar 27. 2023
+	- Ein neuer Abschnitt wurde zu Ameisenhölle hinzugefügt.
+Februar 22. 2023
+	- Drops sind nicht mehr für jeden Spieler, der zur Zerstörung eines Mobs beiträgt, gleich.
+	- Sie werden jetzt für jeden Spieler zufällig ausgewürfelt.
+	- Wir haben ein Problem festgestellt, bei dem das Zahlungssystem das Land des Spielers falsch identifizierte, was zum Fehlschlagen einiger Zahlungen führte.
+	- Wir haben eine Option aktiviert, das Zahlungsland auszuwählen. Wir arbeiten mit unserem Zahlungsabwickler daran, es zu beheben, damit es bald automatisch identifiziert wird.
+Februar 20. 2023
+	- Ein neuer Abschnitt wurde zu Ameisenhölle hinzugefügt.
+
+Februar 19. 2023
+	- Zwei Mobs wurden zu Centralia Sewers hinzugefügt.
+	- Zwei neue Blütenblätter wurden hinzugefügt.
+
+Februar 14. 2023
+	- Ultra Mobs haben jetzt eine 1% Chance, als Super Mobs zu spawnen, noch mächtigere Mobs mit möglicherweise erstaunlichen Drops.
+	- Der Schadens-Schwellenwert für Ultra+ Mobs, um Drops zu erhalten, wurde von 5% auf 1% gesenkt.
+	- Die maximale Anzahl von Spielern, die Drops erhalten können, wurde von 4 auf 15 erhöht.
+	- Yggdrasil wurde leicht generft, heilt jetzt bei Wiederbelebung weniger.
+	- Es wurde behoben, dass Hornet keinen Rückstoß erhält, wenn es Raketen abfeuert.
+
+Februar 13. 2023
+	- Accounts, die Sterne im Premium-Shop gekauft haben, müssen keine Werbung mehr ansehen (verdienen aber weiterhin Sterne, als ob sie es getan hätten).
+Februar 12. 2023
+	- Drittes Auge stapelt sich nicht mehr.
+
+Februar 10. 2023
+	- Ein Premium-Shop wurde hinzugefügt.
+	- Du kannst das Spiel jetzt unterstützen, indem du Blütenblätter mit Sternen kaufst, die du mit Geld oder durch das Ansehen von Werbung erwerben kannst.
+	- Ein paar Blütenblätter wurden neu ausbalanciert.
+	- Die TP-Kosten vieler Talente wurden geändert.
+	- Die TP-Belohnung pro Level wurde geändert (jetzt ist es immer 1 pro Level).
+	- Ein paar neue Talente wurden hinzugefügt.
+	- Die Talent-Verteilung von jedem wurde kostenlos zurückgesetzt.
+
+Januar 29. 2023
+	- Wir haben alle Mobs und Blütenblätter neu ausbalanciert.
+	- Die Idee ist, das frühe Spiel ein wenig zu verlängern, da es zu einfach war, in der ersten Stunde des Spiels legendäre Blütenblätter zu bekommen.
+Januar 28. 2023
+	- Spitznamen sind jetzt permanent und einzigartig. Du wirst beim ersten Mal, wenn du spielst, nach einem gefragt.
+	- Mobs sind nicht mehr durch bloße physische Raumgrenzen eingeschränkt. Ihre Hitbox gegen die Karte wurde erheblich verkleinert.
+Januar 21. 2023
+	- Ein neuer Kartenabschnitt wurde zu Centralia Fields, East Waters und South Desert hinzugefügt.
+	- Die Art, wie sich Käfer bewegen, wurde geändert.
+
+Januar 19. 2023
+	- Das Spiel hat endlich eine Weltkarte.
+	- Genieße das Erkunden und Finden interessanter Orte.
+	- Beachte, dass sie immer noch ziemlich klein ist, wir planen, bald weitere Bereiche hinzuzufügen.
+	- Squads wurden vorerst deaktiviert, da sie erhebliche Arbeit erfordern, um wieder zu funktionieren.
+Januar 2. 2023
+	- Aufgrund großer Nachfrage wurde die im vorherigen Changelog erwähnte Änderung auf heute geändert.
+	- Wir führen eine neue Blütenblatt-Seltenheit ein: Super.
+	- Wir haben ein paar Befehle hinzugefügt, um sich Squads anzuschließen/zu erstellen, während man im Spiel ist, tippe /help im Chat für mehr Infos.
+	- Standardmäßig wird eine Chat-Nachricht nur von Leuten um dich herum gesehen.
+	- Um sie an deine Squad-Mitglieder zu senden, egal wo sie sind, stelle /squad voran oder drücke TAB.
+Januar 1. 2023
+	- Summoner-Blütenblätter wurden wieder aktiviert. Beschworene Mobs haben keine Kollision mehr mit anderen Squad-Mobs.
+	- Beschworene Mobs verursachen jetzt Kollisionsschaden an nicht-Squad-freundlichen Mobs.
+	- Ein Bereich kann jetzt vorübergehend keine Mobs mehr haben, wenn sie zu schnell gefarmt werden.
+	- Das Fertigen von Ultras wurde vorübergehend deaktiviert. Wir werden sie zu einer permanenten Seltenheit überarbeiten.
+	- Bestehende Ultras können weiterhin verwendet werden. Am 3. Januar: Alle 10 Ultras werden in ein Mythic zurückverwandelt.
+	- Dann wird jeder Rest für 50k absorbiert.
+	- Höherstufige Mobs haben jetzt unterschiedlich viel Widerstand gegen Verlangsamung.
+Dezember 30. 2022
+	- Drops werden jetzt unter den 4 Spielern geteilt, die den meisten Schaden an dem Mob verursacht haben (solange sie mindestens 5% Schaden verursachen).
+	- Squad-Schaden wird zusammen gezählt. Nur Blumen in etwa Bildschirm-Entfernung können Drops von einem Mob bekommen.
+Dezember 29. 2022
+	- Als besonderes Event werden wir einen Spielmodus veranstalten, der einigen von euch bekannt vorkommen könnte.
+	- Viel Spaß!
+	- Einige Summoner-Blütenblätter sind in der Hauptkarte dieses Modus deaktiviert (immer noch in Ameisenlöchern verwendbar).
+	- Leider ist dies zu ausnutzbar.
+
+Dezember 28. 2022
+	- Wir experimentieren mit einer RIESIGEN Neuausbalancierung des gesamten Spiels.
+	- Wir haben dafür die Wellen von allen zurückgesetzt. Bitte sei geduldig, während wir Dinge optimieren, um alles perfekt zu machen.
+	- Die Idee ist, die Lücke zwischen den Seltenheiten zu vergrößern. So dass, wenn du ungewöhnliche Blütenblätter hast, ein seltener Mob eine größere Herausforderung darstellt.
+	- Vor diesem Update gab es nicht wirklich genug Unterscheidung zwischen den Seltenheiten der niedrigeren Mobs.
+
+Dezember 26. 2022
+	- Chat wurde hinzugefügt.
+	- Schadenszahlen wurden hinzugefügt, in den Einstellungen umschaltbar (standardmäßig an).
+	- Die Werte in den Blütenblatt-Tooltips werden jetzt korrekt aktualisiert, um die Werte nach Berücksichtigung von Talenten zu zeigen.
+	- Weitere Medic-Talentstufen wurden hinzugefügt.
+	- Das Glück-Talent wurde entfernt, jeder, der es besaß, wurde entschädigt.
+Dezember 20. 2022
+	- Wir haben Desert eine Textur hinzugefügt. Andere Karten werden bald ihre eigenen bekommen.
+	- Schau dir den Discord-Server für den Wettbewerb an!
+
+Dezember 11. 2022
+	- Es ist jetzt möglich, all deine TP zu erstatten, zu einem Preis von 5 Levels.
+Dezember 10. 2022
+	- Aufgrund einiger Änderungen im Talentbaum haben wir die Talente von allen zurückgesetzt und alle TP erstattet.
+November 30. 2022
+	- Mobile-Nutzer können jetzt auf dem Fertigungsbildschirm auf ein Blütenblatt tippen und halten, um viele auf einmal hinzuzufügen.
+	- Um das Spiel ein wenig einfacher zu machen, bewegen sich Blütenblätter jetzt auf Feinde in einer bestimmten Entfernung von ihnen zu, was es einfacher machen sollte, Feinde zu treffen.
+	- Da viele Leute ihre TP ausgegeben haben, ohne zu merken, wie permanent sie sind, werden wir ein zukünftiges Update (Ende Dezember) machen, in dem Spieler ihre TP-Verteilung einmal pro Jahr zurücksetzen können.
+	- Zur Erinnerung, wir werden im Laufe der Zeit weitere Dinge hinzufügen, für die man TP ausgeben kann.
+November 29. 2022
+	- Das lang erwartete Talente-Update ist da.
+	- Das Töten von Mobs gibt nicht mehr XP.
+	- Wir haben die Levels von allen auf Level 1 zurückgesetzt, da dieses Update die Art und Weise, wie Levels erworben werden, erheblich ändert.
+	- Blütenblätter können jetzt absorbiert werden, um XP zu verdienen.
+	- Das Vorankommen in den Levels gibt TP, die verwendet werden können, um Talente aufzuwerten.
+	- Talente haben einen permanenten Effekt auf deine Blume. Einmal aufgewertet, sind sie für immer freigeschaltet.
+	- Es gibt keine Möglichkeit, ausgegebene TP auf Talente rückgängig zu machen.
+	- Wir könnten die Formel für die benötigte XP auf jedem Level ändern.
+	- Wenn ja, werden wir die Levels von allen an die neue Formel anpassen (und alle TP vergeben oder zurücknehmen).
+	- Das Level-Cap wurde auf 200 erhöht.
+
+November 15. 2022
+	- Hornet-Gesundheit generft.
+November 6. 2022
+	- Die Anzahl der Mobs in jeder Welle wurde optimiert.
+	- Die Kartengröße in späteren Wellen wurde optimiert.
+	- Wir versuchen, das Beseitigen von Mobs zu fördern, bevor die Welle endet, indem wir alle Mobs aggressiv machen, wenn sie endet.
+	- Die Kartengrößenänderungen machen es auch schwieriger, an einem Ort zu bleiben und einfach alle Mobs zu tanken.
+	- Wir haben die höchste Welle, die von jedem besiegt wurde, auf Welle 25 zurückgesetzt, wenn sie zuvor höher war.
+	- Dies liegt an der Änderung der Wellen-Schwierigkeit.
+	- Feinde haben nicht mehr die gleiche Angriffsreichweite wie ihre Aggro-Reichweite (so dass zum Beispiel Hornissen nicht anfangen, von der halben Karte entfernt anzugreifen).
+November 4. 2022
+	- Die Karte skaliert jetzt basierend auf den darin enthaltenen Mobs, dies sollte eine Überfüllung in späten Wellen vermeiden.
+	- Das Rezept für Ultra-Blütenblätter wurde geändert.
+	- Jetzt werden 50 Ultras aus 5 Mythics hergestellt.
+November 3. 2022
+	- Das Rezept für Ultra-Blütenblätter wurde geändert.
+	- Jetzt werden 3 Ultras aus 1 Mythic hergestellt.
+	- Wird bei Gebrauch nicht mehr in Mythic zurückverwandelt, es ist einfach für immer verloren.
+	- Unbenutzte Ultras vor diesem Update wurden in 2 Mythics umgewandelt (altes Rezept).
+
+November 2. 2022
+	- Ultra-Blütenblätter wurden hinzugefügt.
+	- Du kannst 2 Mythics kombinieren, um ein Ultra zu bilden.
+	- Ultra-Blütenblätter sind um ein Vielfaches stärker als Mythics, halten aber nur für ein Match.
+	- Nach einem Match werden sie in 1 Mythic zurückverwandelt (das andere geht verloren).
+Oktober 20. 2022
+	- Das Pseudo-RNG-System wurde aus der Fertigung entfernt. Jetzt ist es wieder wirklich zufällig ohne steigende Chancen.
+	- Wenn du fehlgeschlagene Versuche bei einem bestimmten Blütenblatt hast, wird weiterhin das alte System verwendet, bis du erfolgreich bist (damit du keine bereits gesammelten erhöhten Chancen verlierst).
+Oktober 11. 2022
+	- Apple ID-Login wurde hinzugefügt. Beachte, dass es Apple ID-Accounts nicht mit Discord-Accounts zusammenführt.
+	- Wenn du dich bereits mit Discord angemeldet hast, verwende das weiterhin, um dich anzumelden.
+	- Diese Ergänzung soll es für diejenigen einfacher machen, die keinen Discord-Account haben, ihren Fortschritt zu behalten.
+September 13. 2022
+	- PvP hat jetzt Mobs mit höherer Seltenheit (entspricht Welle 18 oder so in PvE).
+	- PvP hat jetzt wieder eine Anzeigetafel.
+	- Das Töten von Spielern in PvP gibt jetzt Basic-Blütenblätter, die Seltenheit hängt davon ab, wie viele Punkte sie haben.
+	- Die PvP-Kartengröße ändert sich je nachdem, wie viele Spieler im Spiel sind.
+	- Magnete erhöhen die Aufnahmereichweite in PvP nicht mehr.
+
+September 12. 2022
+	- Zusätzliche Statistiken in der Mob-Galerie wurden hinzugefügt.
+September 6. 2022
+	- Da die Wellen-Schwierigkeit erheblich geändert wurde, setzen wir die höchste Welle, die von jedem besiegt wurde, auf 0 zurück.
+	- Die Chance auf Spezial-Wellen beträgt jetzt 15%.
+September 5. 2022
+	- Blutegel teilen jetzt ihre Gesundheit unter allen Segmenten.
+	- Spezielle Einzel-Mob-Wellen sind nicht mehr auf bestimmten Wellen, sondern können zufällig auf jeder Welle auftreten.
+	- Die Art und Weise, wie die anfängliche Welle für ein Squad berechnet wird, wurde geändert, was höhere anfängliche Wellen ermöglicht.
+	- Die Drop-Rate wurde zur Kompensation leicht reduziert.
+	- Beim Beitritt zu einem öffentlichen Squad werden Spieler immer in das Spiel mit der höchsten Welle platziert, das ihnen derzeit zur Verfügung steht.
+September 1. 2022
+	- Die Mythic-Fertigungschance wurde auf 3% erhöht.
+
+August 31. 2022
+	- Erbsen wurden in Erbsen und Trauben aufgeteilt.
+	- Bestehende Erbsen wurden in Trauben umgewandelt.
+
+August 30. 2022
+	- Mehrere Mythic-Blütenblätter wurden überarbeitet.
+	- Blatt kann jetzt freundliche Mobs heilen.
+
+August 29. 2022
+	- Eine Wellenleiste wurde hinzugefügt.
+	- Wir haben begonnen, Leute zu bannen, die jegliche Art von Skripten verwenden.
+	- Ein Bann ist permanent und führt zum Verlust des gesamten Fortschritts.
+August 28. 2022
+	- Ein Autocraft-Button wurde am unteren Rand des Fertigungsmenüs hinzugefügt.
+	- Er wird automatisch deine seltensten Blütenblätter bewahren, so dass er immer sicher zu verwenden ist.
+August 26. 2022
+	- Viele Änderungen wurden in der letzten Woche vorgenommen, aber wir waren zu faul, sie in den Changelog zu schreiben.
+	- Ein AFK-Timer in öffentlichen Squads wurde hinzugefügt.
+
+August 18. 2022
+	- Ameisenlöcher haben jetzt einen Timer, damit Spieler nicht afk drinnen sein können.
+August 17. 2022
+	- Die Drop-Chance für höhere Seltenheiten wurde ein wenig verringert.
+	- Die Fertigungschancen für höhere Seltenheiten wurden erhöht.
+August 16. 2022
+	- Spieler können jetzt auf Welle 11 starten.
+	- Mobs können jetzt nur noch Blütenblätter von höchstens ihrer eigenen Seltenheit fallen lassen.
+	- Die Blütenblatt-Drop-Rate wurde zur Kompensation optimiert.
+	- Die Fertigungschancen wurden geändert.
+	- Die Farbe der Seltenheit 'Selten' ist jetzt ein bisschen blauer.
+August 10. 2022
+	- Eine Totzone um die Mitte des Bildschirms wurde hinzugefügt, damit Maus-Nutzer ihre Blume still halten können.
+August 9. 2022
+	- Ein 'Alle fertigen'-Button wurde für die mobile Version hinzugefügt (immer noch nicht vollständig unterstützt, aber dies wird einen Schmerzpunkt beheben).
+	- Eine Einstellung für die minimale Wellenanzeige wurde hinzugefügt, die Mobs in der Wellen-Benutzeroberfläche nicht anzeigt.
+August 7. 2022
+	- Viele Blütenblätter wurden neu ausbalanciert. Sie sind jetzt in offensive und defensive Typen unterteilt, was ändert, wie ihr Schaden und ihre Gesundheit skalieren.
+	- Es wurde behoben, dass Tode durch Gift falsch beschriftet wurden.
+
+August 5. 2022
+	- Spieler treten jetzt automatisch bestehenden öffentlichen Spielen bei, solange sie die Welle, auf der sich der Squad befindet, besiegt haben.
+August 4. 2022
+	- Späte Wellen wurden neu ausbalanciert. Sie sind jetzt deutlich kürzer als zuvor.
+	- Das Lightning-Blütenblatt wurde überarbeitet.
+August 2. 2022
+	- Wir werden jetzt alle 24 Stunden zwischen PvE-Szenarien rotieren.
+
+August 1. 2022
+	- Mob-Galerie wurde hinzugefügt.
+	- Sie verfolgt jeden Mob, den du besiegt hast.
+
+Juli 30. 2022
+	- Die Reichweite des Lightning-Blütenblatts wurde reduziert.
+	- Kaktus wird bei höherer Seltenheit nicht mehr giftig, sondern hat mehr Gesundheit.
+
+Juli 29. 2022
+	- Ozean veröffentlicht.
+	- Er wird Desert für ein paar Tage ersetzen, dann werden wir täglich oder so zwischen ihnen abwechseln.
+Juli 25. 2022
+	- Wissenschaftler haben jetzt entdeckt, dass die Karte ein Kreis ist, anstatt ein Quadrat, wie zuvor gedacht.
+	- Mobs in jeder Welle wurden angepasst.
+	- Einstellung zum Ausblenden von Drops mit niedrigerer Seltenheit wurde hinzugefügt.
+	- Du kannst sie immer noch aufheben, du wirst sie nur nicht sehen können.
+	- Dies ist eine Problemumgehung, bis wir sie optimieren, damit sie das Spiel nicht laggen.
+Juli 24. 2022
+	- Netz stapelt sich nicht mehr, Verlangsamung auf -75% erhöht.
+Juli 22. 2022
+	- Die Seltenheit von Netz beeinflusst jetzt den Radius statt der Dauer.
+Juli 21. 2022
+	- Squads starten jetzt auf einer höheren Welle, die teilweise von der besten Welle abhängt, die jedes Squad-Mitglied besiegt hat.
+	- Balance und so Zeug.
+
+Juli 20. 2022
+	- Die Grund-Gift-Schadensrate wurde auf 15/s erhöht (von 9/s).
+	- Die Mythic-Fertigungschance wurde auf 2% erhöht. Dies könnte temporär sein oder auch nicht.
+	- Magnet stapelt sich nicht mehr mit sich selbst.
+
+Juli 19. 2022
+	- Die Fertigung verwendet jetzt eine Pseudo-Zufallsverteilung, die die Erfolgsrate bei jedem Fehlschlag erhöht, bis eine erfolgreiche Fertigung stattfindet.
+	- Die nominellen Fertigungschancen sind langfristig immer noch die gleichen.
+	- Es wird nicht die berechnete Fertigungschance für jeden Versuch angezeigt.
+	- Zum Beispiel bedeutet eine 75% Fertigungschance, dass es 66.6% der Zeit beim ersten Versuch gelingt und 100% der Zeit beim zweiten Versuch.
+Juli 18. 2022
+	- PvP veröffentlicht.
+	- Salz stapelt sich jetzt mit sich selbst. Reflektierter Schaden wird um 75% gegen Blumen reduziert.
+	- Die Bewegungsgeschwindigkeits-Schwächung von Netz wurde von -75% auf -50% geändert.
+Juli 16. 2022
+	- Die nächste Welle startet jetzt, sobald die aktuelle Welle 4 oder weniger Mobs am Leben hat.
+	- Die Mob-Aggro-Reichweite erhöht sich jetzt ständig, während sie am Leben sind.
+	- Seltenere Mobs geben jetzt wie beabsichtigt mehr Erfahrung.
+	- Die Level-Erfahrungsanforderungen wurden zur Kompensation erhöht.
+
+Juli 15. 2022
+	- Desert-Szenario veröffentlicht.
+Juli 14. 2022
+	- Die Inventarverwaltung im Spiel wurde vereinfacht, jetzt ist es nur noch möglich, das primäre und sekundäre Blütenblatt für jeden Slot zu tauschen.
+Juli 13. 2022
+	- Ameisenlöcher können jetzt wieder höhere Seltenheiten haben, aber nur die Königin wird über Selten sein.
+	- Blütenblätter haben jetzt eine Mythic-Seltenheit. Es fällt nicht von Mobs, nur über Fertigung erhältlich.
+Juli 12. 2022
+	- Mobs können jetzt nur noch Blütenblätter bis zu 1 Seltenheitsstufe über sich selbst fallen lassen.
+	- Ameisenlöcher können keine höhere Seltenheit als Selten mehr haben.
+	- 'Alle fertigen'-Button wurde hinzugefügt, halte SHIFT, bevor du den Fertigen-Button klickst.
+
+Juli 11. 2022
+	- Das Spiel wurde wiederveröffentlicht.
+	- Es ist nichts mehr so wie es vorher war, also kann dieser Changelog auch gelöscht werden :)

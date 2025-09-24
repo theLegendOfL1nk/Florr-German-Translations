@@ -1,0 +1,37 @@
+UI/Time/Days={#UI/Time/Days/{0:1orN}}
+UI/Time/Hours={#UI/Time/Hours/{0:1orN}}
+UI/Time/Minutes={#UI/Time/Minutes/{0:1orN}}
+UI/Time/Seconds={#UI/Time/Seconds/{0:1orN}}
+UI/Time/Now=sofort
+
+UI/TooltipTime/Days={#UI/TooltipTime/Days/{0:1orN}}
+UI/TooltipTime/Hours={#UI/TooltipTime/Hours/{0:1orN}}
+UI/TooltipTime/Minutes={#UI/TooltipTime/Minutes/{0:1orN}}
+UI/TooltipTime/Seconds={#UI/TooltipTime/Seconds/{0:1orN}}
+UI/TooltipTime/Now=sofort
+
+UI/Tooltip/Grouping=1000
+UI/Tooltip/Group0={0}
+UI/Tooltip/Group1={0}k
+UI/Tooltip/Group2={0}m
+UI/Tooltip/Group3={0}b
+UI/Tooltip/Group4={0}t
+
+# Helpers
+UI/Time/Days/1=1 Tag
+UI/Time/Days/N={0} Tage
+UI/Time/Hours/1=1 Stunde
+UI/Time/Hours/N={0} Stunden
+UI/Time/Minutes/1=1 Minute
+UI/Time/Minutes/N={0} Minuten
+UI/Time/Seconds/1=1 Sekunde
+UI/Time/Seconds/N={0} Sekunden
+
+UI/TooltipTime/Days/1=1 Tag
+UI/TooltipTime/Days/N={0:tooltip} Tage
+UI/TooltipTime/Hours/1=1 Stunde
+UI/TooltipTime/Hours/N={0:tooltip} Stunden
+UI/TooltipTime/Minutes/1=1 Minute
+UI/TooltipTime/Minutes/N={0:tooltip} Minuten
+UI/TooltipTime/Seconds/1=1 Sekunde
+UI/TooltipTime/Seconds/N={0:tooltip} Sekunden

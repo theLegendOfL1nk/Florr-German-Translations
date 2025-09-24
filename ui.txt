@@ -1,0 +1,322 @@
+UI/Language/Name=Deutsch
+# These are the translators that worked on this translation.
+UI/Language/Credits=
+
+UI/Title/Loading=Wird geladen...
+UI/Title/Connecting=Verbinde...
+UI/Title/LoggingIn=Melde mich an...
+UI/Title/Ready=Bereit
+UI/Title/GuestName=Gast
+UI/Title/GuestLimitation=Sie können einen Spitznamen wählen, sobald Sie ein Konto verknüpfen oder Level {0} erreichen.
+UI/Title/LockedInHel=Du steckst für {0:time} in Hel fest.
+UI/Title/Name/Title=Diese hübsche kleine Blume heißt...
+UI/Title/Name/Rules1=Ihr Name muss alphanumerisch oder {2} sein und {0}~{1} Zeichen enthalten.
+UI/Title/Name/Rules2=Muss mindestens {0} alphanumerische Zeichen haben.
+UI/Title/Name/Rules3=Darf keine aufeinanderfolgenden {0} Zeichen enthalten.
+UI/Title/Name/Rules4=Dieser Name ist dauerhaft und kann später nicht mehr geändert werden.
+UI/Title/Name/Button=OK
+UI/Title/Name/Bad=Ihr Spitzname wurde zurückgesetzt, bitte wählen Sie einen neuen.
+UI/Title/Name/AlreadyTaken=Spitzname bereits vergeben.
+UI/Title/Name/InternalError=Interner Fehler, versuchen Sie es später erneut.
+
+UI/Title/Biome={#UI/Title/Biome/{0}}
+UI/Title/Biome/0=Garten
+UI/Title/Biome/1=Wüste
+UI/Title/Biome/2=Ozean
+UI/Title/Biome/3=Dschungel
+UI/Title/Biome/4=Hel
+
+UI/Login/Title=Konto
+UI/Login/PlayAsGuest=Als Gast spielen
+UI/Login/SignInApple=Mit Apple anmelden
+UI/Login/SignInDiscord=Mit Discord anmelden
+UI/Login/Logout=Abmelden
+UI/Login/AccountID=Konto-ID:
+UI/Login/Connecting=(verbinde)
+UI/Login/GuestName=Gast
+UI/Login/GuestInfo=Wenn Sie bereits ein Gastkonto auf diesem Gerät haben,<n/>wird bei der Anmeldung dieses Konto verknüpft und Ihr Fortschritt beibehalten.
+UI/Login/LinkInfo=Sie können Ihr Konto verknüpfen, um<n/>Ihren Fortschritt auf allen Geräten zu behalten.
+UI/Login/Linked=Verknüpft
+UI/Login/SupportPIN=Support-PIN: {0}
+UI/Login/SupportPINHidden=Support-PIN: (klicken um anzuzeigen)
+UI/Login/SupportPINInstructions1=Speichern Sie dies, falls Sie den Zugriff auf Ihr Konto verlieren
+UI/Login/SupportPINInstructions2=Geben Sie Ihre Support-PIN an niemanden weiter
+UI/Login/Reminder=Verknüpfen Sie Ihr Konto, um Ihren Fortschritt zu speichern
+
+UI/Social/Discord=Treten Sie unserer Discord-Community bei!
+UI/Social/QQ=加入我们的QQ群!
+
+UI/AbandonGame=Spiel aufgeben
+UI/Reconnecting=Verbindung verloren, stelle wieder her...
+
+UI/LevelBar/Level=Lvl {0}
+UI/LevelBar/LevelLong=Lvl {0} Blume
+UI/LevelBar/XP={0}/{1} EP
+
+UI/Scoreboard/Title={#UI/Scoreboard/Title/{0:1orN}}
+UI/Scoreboard/Title/1=1 Blume
+UI/Scoreboard/Title/N={0} Blumen
+UI/Scoreboard/HiddenName=Spieler #{0}
+
+UI/Chat/PromptTap=Hier tippen, um zu chatten
+UI/Chat/PromptClick=Hier klicken, um zu chatten
+UI/Chat/PromptKeyboardOrClick=Drücken Sie [ENTER] oder klicken Sie hier, um zu chatten
+UI/Chat/Player/Block=Blockieren
+UI/Chat/Player/ReportMessage=Nachricht melden
+UI/Chat/Player/Whisper=Flüstern
+UI/Chat/Player/InviteToSquad=Zum Trupp einladen
+UI/Chat/Player/InviteToGuild=Zur Gilde einladen
+
+UI/Flower/Level=Lvl {0}
+
+# When you evade damage
+UI/Damage/Evade=Ausweichen
+
+# When the target evades damage
+UI/Damage/Miss=Fehlschlag
+
+UI/Dummy/Last=Zuletzt: {0:tooltip}
+UI/Dummy/Total=Gesamt: {0:tooltip}
+UI/Dummy/DPS=DPS: {0:tooltip}
+
+UI/Death/Title=Du wurdest zerstört von:
+UI/Death/NoSource=Eine mysteriöse Entität
+UI/Death/Continue=Weiter
+UI/Death/Close=Schließen
+UI/Death/CollectedThisRun=In diesem Lauf gesammelt
+
+UI/AFKCheck/Title=AFK-Prüfung
+UI/AFKCheck/Instructions=Ziehen Sie den Kreis bis zum Ende
+
+UI/Achievements/Title=Erfolge
+UI/Achievements/Reward=Belohnung
+UI/Achievements/RewardTP={0} TP
+UI/Achievements/Done=Erledigt
+UI/Achievements/Track=Verfolgen
+UI/Achievements/TrackAutomatically=Automatisch verfolgen
+UI/Achievements/Hidden=???
+UI/Achievements/TotalProgress={0}/{1} abgeschlossen
+UI/Achievements/UnlockedNotification={#UI/Achievements/UnlockedNotification/{0:1orN}}
+UI/Achievements/UnlockedNotification/1=Erfolg freigeschaltet
+UI/Achievements/UnlockedNotification/N=Erfolge freigeschaltet
+
+UI/MobGallery/Title=Mob-Galerie
+
+UI/Changelog/Title=Änderungsprotokoll
+UI/Changelog/Bottom=Ältere Einträge im Änderungsprotokoll nicht verfügbar
+
+UI/Inventory/Title=Inventar
+UI/Inventory/Stack=Stapel
+UI/Inventory/Instructions=Ziehen Sie ein Blütenblatt, um es auszurüsten
+UI/Inventory/Speed=Geschwindigkeit
+UI/Inventory/Rarity={#UI/Petal/Rarity}
+
+UI/Guild/Title=Gilde
+UI/Guild/NoGuild=Sie haben noch keine Gilde
+UI/Guild/Invite=Sie wurden eingeladen zu:
+UI/Guild/Invite/Button=Akzeptieren
+UI/Guild/Invite/Expiration=Diese Einladung läuft bald ab, wenn sie nicht akzeptiert wird
+UI/Guild/ChatSetting=Chat
+UI/Guild/SquadButton=Trupp
+UI/Guild/KickButton=Kicken
+UI/Guild/Leader=(Anführer)
+UI/Guild/Members={#UI/Guild/Members/{0:1orN}}
+UI/Guild/Members/1=Mitglied (1)
+UI/Guild/Members/N=Mitglieder ({0})
+UI/Guild/LeaveButton=Verlassen
+UI/Guild/Leave/Title=Gilde verlassen
+UI/Guild/Leave/Instructions=Sind Sie sicher?
+UI/Guild/Leave/Confirm=Verlassen
+UI/Guild/Leave/Cancel=Abbrechen
+
+UI/Squad/Title=Trupp
+UI/Squad/Error/NotAllowed=Trupps in diesem Modus nicht erlaubt
+UI/Squad/Error/Spam=Das machen Sie zu oft
+UI/Squad/Error/DoesNotExist=Trupp existiert nicht
+UI/Squad/Error/CannotJoin=Sie können diesem Trupp nicht beitreten
+UI/Squad/Error/LevelDifference=Ihr Level ist nicht nah genug am Trupp-Level
+UI/Squad/Error/Full=Trupp ist voll
+
+UI/Shop/Title=Shop
+UI/Shop/Button=Shop
+UI/Shop/Instructions=Heutige Angebote:
+UI/Shop/TimeLeft=Der Shop ändert sich in {0:time}
+UI/Shop/Lock=Sperren
+UI/Shop/LockedChanged=Der Shop ändert sich, sobald er entsperrt ist.
+UI/Shop/LockedNoChange=Der Shop ändert sich nicht, während er gesperrt ist.
+UI/Shop/StarsHelp1=Sie erhalten Sterne, indem Sie Herausforderungen abschließen, oder Sie können
+UI/Shop/StarsHelp2=einige kaufen, indem Sie auf die Zahl rechts klicken.
+UI/Shop/MustLink1=Um Einkäufe zu tätigen, müssen Sie zuerst
+UI/Shop/MustLink2=Ihr Konto mit Discord oder Apple verknüpfen.
+UI/Shop/MustLinkCancel=Abbrechen
+UI/Shop/BuyStars/Instructions=Im Falle von Problemen mit Ihrem Kauf,<n/>kontaktieren Sie bitte unseren Zahlungsabwickler:<n/>support@xsolla.com oder Live-Chat unter xsolla.com.
+UI/Shop/BuyStars/Extra=Ich habe zu viel Geld
+UI/Shop/BuyStars/Cancel=Abbrechen
+UI/Shop/BuyPetal/Title=Bestätigen
+UI/Shop/BuyPetal/Instructions=Sind Sie sicher, dass Sie dies kaufen möchten?<n/><c val="{#Colors/danger}">Blütenblattkäufe sind nicht erstattungsfähig</c>
+UI/Shop/BuyPetal/Cancel=Abbrechen
+UI/Shop/MagicPetalError/Title=Fehler
+UI/Shop/MagicPetalError/Instructions=Sie können keine magischen Blütenblätter kaufen,<n/>bis Sie ein {#Petals/{0}/FullName} haben.
+UI/Shop/MagicPetalError/Cancel=Abbrechen
+UI/Shop/Loyalty/Title=Vielen Dank!
+UI/Shop/Loyalty/Instructions=Als Dankeschön für Ihre Unterstützung,<n/>möchten wir Ihnen kostenlos einige Sterne geben.<n/><n/>Dies entspricht dem, was Sie bekommen hätten, wenn Sie<n/>den gleichen Geldbetrag bereits ausgegeben hätten, aber mit größeren Paketen.
+UI/Shop/Price/USD=${0}
+
+UI/Banned/Title=GEBANNT
+UI/Banned/Instructions=Ihr Konto wurde gesperrt.
+UI/Banned/TimeLeft=Diese Sperre läuft ab in {0:time}.
+UI/Banned/Permanent=Diese Sperre ist permanent.
+UI/Banned/Account=Konto: {0}
+
+UI/DailyChallenge/Title=Herausforderung
+UI/DailyChallenge/Button=Herausforderung
+UI/DailyChallenge/Instructions=Besiegen Sie diese Feinde:
+UI/DailyChallenge/TimeLeft=Herausforderungen ändern sich in {0:time}
+UI/DailyChallenge/Claimed=Beansprucht
+UI/DailyChallenge/SupportersOnly=Herausforderung verfügbar<n/>nur für Unterstützer.
+UI/Bonus/Title=Bonus
+UI/Bonus/Button=Bonus
+UI/Bonus/Instructions=Verdienen Sie Bonus-Drops
+UI/Bonus/Instructions2=Für die erste Stunde, die Sie jeden Tag spielen, erhalten Sie zusätzliche Drops.
+UI/Bonus/Pill/Label={0}x
+UI/Bonus/Delay=Sie können Ihren Bonus in {0:time} wieder aktivieren.
+UI/Bonus/CurrentlyActive=Ihr Bonus ist für {0:time} aktiv.
+UI/Bonus/Available=Sie können Ihren Bonus jetzt aktivieren.
+UI/Bonus/AvailableExpiration=Wenn Sie Ihren Bonus nicht aktivieren, wird er in {0:time} zurückgesetzt.
+UI/Bonus/AutoDelay=Ihr Bonus wird in {0:time} wieder automatisch aktiviert.
+UI/Bonus/Activate=Aktivieren
+UI/Bonus/Activate/Setting=Automatisch aktivieren
+
+UI/Petal/Name={#Petals/{0:base}/Name}
+UI/Petal/SortName={#Petals/{0:base}/Name}
+UI/Petal/FullName={#Petals/{0:base}/FullName}
+UI/Petal/Description={#Petals/{0:base}/Description}
+UI/Petal/Rarity={#Rarities/{0:rarity}/Name}
+UI/Petal/Reload1={0}s
+UI/Petal/Reload2={0}s + {1}s
+
+UI/Mob/Name={#Mobs/{0:base}/Name}
+UI/Mob/SortName={#Mobs/{0:base}/Name}
+UI/Mob/Description={#Mobs/{0:base}/Description}
+UI/Mob/Rarity={#Rarities/{0:rarity}/Name}
+
+UI/Map/Name={#Maps/{0}/Name}
+UI/Map/Changing={#Maps/{0}/Changing#UI/Map/Changing/generic}
+UI/Map/Changing/generic=Irgendetwas geschieht...
+
+UI/Achievements/Name={#Achievements/{0}/Name:1-}
+UI/Achievements/SortName={#Achievements/{0}/Name:1-}
+UI/Achievements/Description={#Achievements/{0}/Description:1-}
+UI/Achievements/ExtraDescription={#Achievements/{0}/ExtraDescription:1-}
+UI/Achievements/Rarity={#UI/Petal/Rarity}
+
+UI/Talent/Title=Talente
+UI/Talent/Name={#Talents/{0}/Name:1-}
+UI/Talent/Description={#Talents/{0}/Description:1-}
+UI/Talent/Rarity={#Rarities/{1}/Name}
+UI/Talent/TP=TP
+UI/Talent/Tooltip=Sie können mehr TP durch Levelaufstieg erhalten
+UI/Talent/Reset=Zurücksetzen
+UI/Talent/HoldToUpgrade=HALTEN, um aufzuwerten
+
+UI/Craft/Title=Herstellen
+UI/Craft/Button=Herstellen
+UI/Craft/Chance={0:perc}% Erfolgsaussicht
+UI/Craft/UnknownChance=?% Erfolgsaussicht
+UI/Craft/CombineInstructions=Kombinieren Sie {0} des gleichen Blütenblatts, um ein Upgrade herzustellen
+UI/Craft/FailureInstructions=Misserfolg zerstört {0}-{1} Blütenblätter
+
+UI/Absorb/Title=Absorbieren
+UI/Absorb/Button=Absorbieren
+UI/Absorb/Instructions=Absorbieren Sie Blütenblätter, um EP zu erhalten<n/><c val="{#Colors/danger}">WARNUNG: Die Blütenblätter werden dabei zerstört</c>
+
+UI/CoinCraft/Title=Handel
+UI/CoinCraft/Button=Handel
+UI/CoinCraft/Instructions=Sie können ein Blütenblatt gegen eine Münze derselben Seltenheit tauschen
+UI/CoinCraft/Delay=Sie können in {0:time} wieder handeln
+
+UI/OracleCraft/Title=Orakel
+UI/OracleCraft/Button=Herstellen
+UI/OracleCraft/Instructions=Das Orakel garantiert eine Herstellung... für den richtigen Preis.
+UI/OracleCraft/Delay=Sie können in {0:time} wieder herstellen
+
+UI/Plinko/Title=Plinko
+UI/Plinko/Auto=Auto
+
+UI/UniqueCraft/Title=Schmieden
+UI/UniqueCraft/Button=Schmieden
+UI/UniqueCraft/Instructions=Einzigartige Blütenblätter halten, bis ein anderer Spieler das gleiche Blütenblatt schmiedet.<n/>Wenn das passiert, erhalten Sie Ihre Super-Blütenblätter zurück.<n/>Die Kosten steigen jedes Mal, wenn dieses Blütenblatt geschmiedet wird.
+UI/UniqueCraft/NoSupers=Sie haben keine Super-Blütenblätter, um dies zu versuchen.
+
+UI/AssemblerCraft/Title=Assemblieren
+UI/AssemblerCraft/Button=Assemblieren
+UI/AssemblerCraft/Instructions=Kombinieren Sie bestimmte Blütenblätter, um ein neues Blütenblatt zu assemblieren.
+UI/Death/Poison=Gift
+
+UI/Settings/Title=Einstellungen
+UI/Settings/Game=Spiel
+UI/Settings/Graphics=Grafik
+UI/Settings/Controls=Steuerung
+UI/Settings/Credits=Credits
+
+UI/Settings/Language=Sprache
+UI/Settings/Language/Warning=HINWEIS: Wird erst nach dem Neustart des Spiels wirksam
+UI/Settings/Language/Automatic=Automatisch
+
+UI/Settings/Realm=Reich
+UI/Settings/Realms={#UI/Settings/Realms/{0}}
+UI/Settings/Realms/0=Automatisch
+UI/Settings/Realms/1=Juliett (US)
+UI/Settings/Realms/2=Romeo (EU)
+UI/Settings/Realms/3=Sierra (ASIA)
+
+UI/Settings/Chat=Chat
+UI/Settings/ChatWhispers=Chat-Flüstern
+
+UI/Settings/AutoJoinSquads=Trupps automatisch beitreten
+
+UI/Settings/HideOtherPetals=Andere Blütenblätter ausblenden
+
+UI/Settings/EquipDrops=Drops ausrüsten
+
+UI/Settings/Quality=Qualität
+UI/Settings/Quality/Low=Niedrig
+UI/Settings/Quality/Medium=Mittel
+UI/Settings/Quality/High=Hoch
+
+UI/Settings/ShowDamageNumbers=Schadenszahlen anzeigen
+
+UI/Settings/ScreenShake=Bildschirm-Wackeln
+
+UI/Settings/LiveIcons=Live-Icons
+
+UI/Settings/TouchControls=Touch-Steuerung
+
+UI/Settings/KeyboardMovement=Tastaturbewegung
+
+UI/Settings/MovementHelper=Bewegungshilfe
+
+UI/Settings/AutoSearchPetals=Blütenblätter suchen, wenn Inventar geöffnet wird
+
+UI/Settings/FixedJoystick=Feststehender Joystick
+
+UI/Settings/InvertAttack=Angriffstaste umkehren
+UI/Settings/InvertDefend=Verteidigungstaste umkehren
+
+UI/Settings/AutoSaveLoadout=Loadout automatisch speichern
+UI/Settings/AutoSaveLoadout/Help=Wenn deaktiviert, drücken Sie [O], um das aktuelle Loadout zu speichern
+
+UI/Settings/Fullscreen=Vollbild
+
+UI/Settings/PrivacyPolicy=Datenschutzrichtlinie
+UI/Settings/TermsOfService=Nutzungsbedingungen
+
+UI/Credits/MadeBy=Gemacht von {0}
+UI/Credits/SomeIcons=Einige Icons von {0}
+UI/Credits/SomeTiles=Einige Kacheln von {0}
+UI/Credits/SpecialThanks=Besonderer Dank
+UI/Credits/Translators=Übersetzer
+
+# The little arrows around dead flowers
+UI/HelperText/Guild=Gilde
+UI/HelperText/Squad=Trupp

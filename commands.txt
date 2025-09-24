@@ -1,0 +1,76 @@
+
+UI/Chat/CommandHelp=/{0} {#Chat/Command/{0}/Args} - {#Chat/Command/{0}/Description}
+
+Chat/Command/help/Args=[cmd]
+Chat/Command/help/Description=Listet alle Befehle auf oder zeigt Hilfe für einen bestimmten Befehl an
+
+Chat/Command/guild/Args=<message>
+Chat/Command/guild/Description=Sendet eine Nachricht nur an andere Gildenmitglieder
+
+Chat/Command/guild-create/Args=<name> <tag>
+Chat/Command/guild-create/Description=Erstellt eine neue Gilde.
+Name muss 3-13 Zeichen lang sein. Tag muss 2-4 Zeichen lang sein
+
+Chat/Command/guild-invite/Args=<name>
+Chat/Command/guild-invite/Description=Lädt einen Spieler in die Gilde ein. Man muss der Anführer sein.
+Der Spieler muss in der Nähe sein
+
+Chat/Command/guild-transfer-leader/Args=<target>
+Chat/Command/guild-transfer-leader/Description=Überträgt die Gildenführerschaft an jemand anderen
+
+Chat/Command/guild-motd/Args=<text>
+Chat/Command/guild-motd/Description=Legt die Gilden-Nachricht des Tages (MOTD) fest
+
+Chat/Command/squad/Args=<message>
+Chat/Command/squad/Description=Sendet eine Nachricht nur an andere Squad-Mitglieder
+
+Chat/Command/squad-create/Args=
+Chat/Command/squad-create/Description=Erstellt einen Squad
+
+Chat/Command/squad-join/Args=<code>
+Chat/Command/squad-join/Description=Tritt einem Squad bei
+
+Chat/Command/squad-leave/Args=
+Chat/Command/squad-leave/Description=Verlässt den Squad
+
+Chat/Command/squad-find-public/Args=
+Chat/Command/squad-find-public/Description=Tritt einem zufälligen öffentlichen Squad bei
+
+Chat/Command/squad-public/Args=
+Chat/Command/squad-public/Description=Macht den Squad öffentlich
+
+Chat/Command/squad-private/Args=
+Chat/Command/squad-private/Description=Macht den Squad privat
+
+Chat/Command/whisper/Args=<target> <message>
+Chat/Command/whisper/Description=Sendet eine Nachricht an einen bestimmten Spieler
+
+Chat/Command/w/Args={#Chat/Command/whisper/Args}
+Chat/Command/w/Description={#Chat/Command/whisper/Description}
+
+Chat/Command/reply/Args=<message>
+Chat/Command/reply/Description=Antwortet auf den zuletzt empfangenen Flüsterton
+
+Chat/Command/r/Args={#Chat/Command/reply/Args}
+Chat/Command/r/Description={#Chat/Command/reply/Description}
+
+Chat/Command/local/Args=<message>
+Chat/Command/local/Description=Sendet eine Nachricht nur an Personen in deiner Nähe
+
+Chat/Command/map/Args=<message>
+Chat/Command/map/Description=Sendet eine Karten-Nachricht
+
+Chat/Command/global/Args=<message>
+Chat/Command/global/Description=Sendet eine globale Nachricht
+
+Chat/Command/unblock/Args=<name>
+Chat/Command/unblock/Description=Entfernt jemanden von deiner Blockier-Liste
+
+Chat/Command/unblock-all/Args=
+Chat/Command/unblock-all/Description=Entblockt jeden auf deiner Blockier-Liste
+
+Chat/Command/rot-speed/Args=<value>
+Chat/Command/rot-speed/Description=Legt die Rotationsgeschwindigkeit der Blüte fest, von 0.0 bis 1.0
+
+Chat/Command/print-players/Args=
+Chat/Command/print-players/Description=Listet die Konto-ID der Spieler in deiner Nähe auf

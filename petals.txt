@@ -1,0 +1,519 @@
+Petals/basic/Name=Basic
+Petals/basic/FullName=Basic
+Petals/basic/Description=Ein nettes Blütenblatt, nicht zu stark, aber auch nicht zu schwach.
+
+Petals/light/Name=Leicht
+Petals/light/FullName=Leicht
+Petals/light/Description=Schwächer als die meisten Blütenblätter, aber lädt sich sehr schnell wieder auf.
+ Petals/rock/Name=Stein
+
+
+Petals/rock/FullName=Stein
+Petals/rock/Description=Extrem robust, aber braucht etwas länger, um sich wieder aufzuladen.
+
+Petals/square/Name=Quadrat
+Petals/square/FullName=Quadrat
+Petals/square/Description=Diese Form... kommt mir bekannt vor...
+
+Petals/rose/Name=Rose
+Petals/rose/FullName=Rose
+Petals/rose/Description=Ihre heilenden Eigenschaften sind erstaunlich.
+ Petals/stinger/Name=Stachel
+
+
+Petals/stinger/FullName=Stachel
+Petals/stinger/Description=Es tut wirklich weh, aber es ist sehr zerbrechlich.
+ Petals/iris/Name=Iris
+
+
+Petals/iris/FullName=Iris
+Petals/iris/Description=Sehr giftig, aber braucht eine Weile, um zu wirken.
+-50% Schaden vs. andere Blumen.
+ Petals/wing/Name=Flügel
+
+
+Petals/wing/FullName=Flügel
+Petals/wing/Description=Es kommt und geht.
+ Petals/missile/Name=Rakete
+
+
+Petals/missile/FullName=Rakete
+Petals/missile/Description=Diese kann man tatsächlich abschießen.
+
+Petals/grapes/Name=Trauben
+Petals/grapes/FullName=Trauben
+Petals/grapes/Description=Es macht poof. Jetzt mit einer geheimen Zutat: Gift.
+ Petals/cactus/Name=Kaktus
+
+
+Petals/cactus/FullName=Kaktus
+Petals/cactus/Description=Nicht sehr stark, aber erhöht irgendwie deine maximale Gesundheit.
+
+Petals/faster/Name=Schneller
+Petals/faster/FullName=Schneller
+Petals/faster/Description=Es ist so leicht, dass es deine anderen Blütenblätter schneller drehen lässt.
+ Petals/bubble/Name=Blase
+
+
+Petals/bubble/FullName=Blase
+Petals/bubble/Description=Physik ist für die Schwachen.
+
+Petals/pollen/Name=Pollen
+Petals/pollen/FullName=Pollen
+Petals/pollen/Description=Asthmatiker aufgepasst.
+
+Petals/dandelion/Name=Löwenzahn
+Petals/dandelion/FullName=Löwenzahn
+Petals/dandelion/Description=Seine interessanten Eigenschaften hemmen Heilungseffekte auf betroffenen Einheiten.
+Betroffene Einheiten haben ihre Heilung um 20% reduziert.
+ Petals/beetle_egg/Name=Ei
+
+
+Petals/beetle_egg/FullName=Käfereier
+Petals/beetle_egg/Description=Etwas Interessantes könnte daraus schlüpfen.
+
+Petals/antennae/Name=Antennen
+Petals/antennae/FullName=Antennen
+Petals/antennae/Description=Ermöglicht deiner Blume, Feinde aus größerer Entfernung zu spüren.
+ Petals/heavy/Name=Schwer
+
+
+Petals/heavy/FullName=Schwer
+Petals/heavy/Description=Dieses Ding ist so schwer, dass sich nichts in den Weg stellt.
+Verlangsamt die Drehgeschwindigkeit der Blütenblätter, wenn es ausgerüstet ist.
+ Petals/yin_yang/Name=Yin Yang
+
+
+Petals/yin_yang/FullName=Yin Yang
+Petals/yin_yang/Description=Dieses mysteriöse Blütenblatt beeinflusst die Drehung deiner Blütenblätter auf unvorhersehbare Weise.
+
+Petals/web/Name=Netz
+Petals/web/FullName=Netz
+Petals/web/Description=Es ist wirklich klebrig.
+
+Petals/honey/Name=Honig
+Petals/honey/FullName=Honig
+Petals/honey/Description=Mobs lieben das.
+ Lockt sie in einem großen Radius an.
+
+
+Mobs werden dies gegenüber Blumen bevorzugen.
+Betroffene Einheiten entwickeln nach einiger Zeit Immunität gegen seine Effekte.
+ Petals/leaf/Name=Blatt
+
+
+Petals/leaf/FullName=Blatt
+Petals/leaf/Description=Sammelt passiv Energie von der Sonne, um deine Blume zu heilen.
+ Petals/salt/Name=Salz
+
+
+Petals/salt/FullName=Salz
+Petals/salt/Description=Reflektiert einen Teil des erlittenen Schadens zurück auf den Gegner, der ihn verursacht hat.
+Mobs höherer Seltenheit haben eine höhere Resistenz gegen Schadensreflexion.
+ Petals/rice/Name=Reis
+
+
+Petals/rice/FullName=Reis
+Petals/rice/Description=Spawnt sehr schnell, ist aber nicht sehr stark.
+
+Petals/corn/Name=Mais
+Petals/corn/FullName=Mais
+Petals/corn/Description=Braucht lange zum Spawnen, hat aber viel Gesundheit.
+ Petals/sand/Name=Sand
+
+
+Petals/sand/FullName=Sand
+Petals/sand/Description=Eine Menge Sandpartikel.
+
+Petals/pincer/Name=Zange
+Petals/pincer/FullName=Zange
+Petals/pincer/Description=Schwächt Gegner vorübergehend, indem es ihre Bewegungsgeschwindigkeit reduziert.
+ Petals/yucca/Name=Yucca
+
+
+Petals/yucca/FullName=Yucca
+Petals/yucca/Description=Heilt deine Blume, aber nur in der defensiven Position.
+
+Petals/magnet/Name=Magnet
+Petals/magnet/FullName=Magnet
+Petals/magnet/Description=Erhöht die Reichweite zum Aufheben von Gegenständen.
+ Petals/yggdrasil/Name=Yggdrasil
+
+
+Petals/yggdrasil/FullName=Yggdrasil
+Petals/yggdrasil/Description=Ein getrocknetes Blatt vom Yggdrasil-Baum.
+Gerüchten zufolge kann es Gefallene wieder zum Leben erwecken.
+ Petals/starfish/Name=Seestern
+
+
+Petals/starfish/FullName=Seestern
+Petals/starfish/Description=Erhöht die Gesundheitsregeneration, solange die Gesundheit unter 75% liegt.
+
+Petals/pearl/Name=Perle
+Petals/pearl/FullName=Perle
+Petals/pearl/Description=Lass es einfach irgendwo fallen und nutze deine kinetischen Kräfte, damit du es nicht verlierst.
+ Petals/lightning/Name=Blitz
+
+
+Petals/lightning/FullName=Blitz
+Petals/lightning/Description=Schlägt in mehrere nahegelegene Feinde ein.
+
+Petals/jelly/Name=Gelee
+Petals/jelly/FullName=Gelee
+Petals/jelly/Description=Niemand berührt das gerne.
+
+Petals/claw/Name=Klaue
+Petals/claw/FullName=Klaue
+Petals/claw/Description=Verursacht zusätzlichen Schaden, wenn das Opfer mehr als 80% Gesundheit hat.
+-50% Schaden vs. andere Blumen.
+ Petals/shell/Name=Muschel
+
+
+Petals/shell/FullName=Muschel
+Petals/shell/Description=Fügt dir oder Verbündeten einen temporären Schild hinzu.
+
+Petals/cutter/Name=Schneider
+Petals/cutter/FullName=Schneider
+Petals/cutter/Description=Ein Freund besaß dies früher... jetzt ist es Zeit für Rache.
+Erhöht den Körperschaden.
+ Petals/dahlia/Name=Dahlie
+
+
+Petals/dahlia/FullName=Dahlie
+Petals/dahlia/Description=Eine kleine Menge an Heilung, aber ziemlich konstant.
+
+Petals/uranium/Name=Uranium
+Petals/uranium/FullName=Uranium
+Petals/uranium/Description=Setzt periodisch Strahlung frei.
+-75% Schaden gegenüber anderen Blumen.
+Die Stärke des Effekts hängt von der Entfernung zum Blütenblatt ab.
+ Petals/sponge/Name=Schwamm
+
+
+Petals/sponge/FullName=Schwamm
+Petals/sponge/Description=Verteilt den von der Blume erlittenen Schaden über einen Zeitraum.
+Wenn es zerstört wird, verursacht es den verbleibenden Schaden auf einmal.
+Verzögert nicht den {#Attribute/PoisonNoColon} Schaden.
+ Petals/soil/Name=Erde
+
+
+Petals/soil/FullName=Erde
+Petals/soil/Description=Erhöht die Gesundheit, aber auch die Blumengröße und verringert die Bewegungsgeschwindigkeit.
+
+Petals/fangs/Name=Reißzahn
+Petals/fangs/FullName=Reißzahn
+Petals/fangs/Description=Heilt basierend auf dem von diesem Blütenblatt verursachten Schaden.
+ Petals/third_eye/Name=Drittes Auge
+
+
+Petals/third_eye/FullName=Drittes Auge
+Petals/third_eye/Description=Ermöglicht deiner Blume, deine Blütenblätter weiter auszudehnen.
+
+Petals/peas/Name=Erbsen
+Petals/peas/FullName=Erbsen
+Petals/peas/Description=Es macht poof.
+ Petals/stick/Name=Stock
+
+
+Petals/stick/FullName=Mysteriöser Stock
+Petals/stick/Description=Ein mysteriöser Stock, der die Kräfte des Windes beschwört.
+ Petals/clover/Name=Klee
+
+
+Petals/clover/FullName=Klee
+Petals/clover/Description=Erhöht dein Glück.
+Glück wird von bestimmten Blütenblättern verwendet, um ihre Werte zu ändern.
+ Petals/powder/Name=Pulver
+
+
+Petals/powder/FullName=Mysteriöses Pulver
+Petals/powder/Description=Erhöht die Bewegungsgeschwindigkeit.
+Deaktiviert, wenn die Blume Schaden nimmt oder sich in der Nähe eines Mobs befindet, der eine bestimmte Seltenheit überschreitet.
+ Petals/air/Name=Luft
+
+
+Petals/air/FullName=Luft
+Petals/air/Description=Es ist buchstäblich nichts.
+
+Petals/basil/Name=Basilikum
+Petals/basil/FullName=Basilikum
+Petals/basil/Description=Erhöht alle erhaltenen Heilungen.
+
+Petals/orange/Name=Orange
+Petals/orange/FullName=Orange
+Petals/orange/Description=Eine süße Zitrusfrucht.
+
+Petals/ant_egg/Name=Ei
+Petals/ant_egg/FullName=Ameisenei
+Petals/ant_egg/Description=Etwas Interessantes könnte daraus schlüpfen.
+ Petals/poo/Name=Poo
+
+
+Petals/poo/FullName=Poo
+Petals/poo/Description=Macht Mobs weniger geneigt, dich anzugreifen.
+
+Petals/relic/Name=Relikt
+Petals/relic/FullName=Mysteriöses Relikt
+Petals/relic/Description=Ein seltsames Relikt.
+ Erhöht die maximale Gesundheit erheblich.
+
+
+Erlittener Schaden wird auf andere Träger verteilt.
+
+Petals/lotus/Name=Lotus
+Petals/lotus/FullName=Lotus
+Petals/lotus/Description=Absorbiert den von der Blume erlittenen Giftschaden.
+ Petals/bulb/Name=Glühbirne
+
+
+Petals/bulb/FullName=Glühbirne
+Petals/bulb/Description=Eine glänzende Glühbirne. Zieht Aggro von Mobs.
+
+Petals/cotton/Name=Baumwolle
+Petals/cotton/FullName=Baumwolle
+Petals/cotton/Description=Absorbiert den von der Blume erlittenen Schaden.
+
+Petals/carrot/Name=Karotte
+Petals/carrot/FullName=Karotte
+Petals/carrot/Description=Robust und zuverlässig.
+ Kann abgeschossen werden und prallt von Wänden ab.
+
+Petals/bone/Name=Knochen
+Petals/bone/FullName=Knochen
+Petals/bone/Description=Robust.
+
+Petals/plank/Name=Planke
+Petals/plank/FullName=Planke
+Petals/plank/Description=Verursacht 20x Schaden vs. Projektile und Blütenblätter.
+
+Petals/tomato/Name=Tomate
+Petals/tomato/FullName=Tomate
+Petals/tomato/Description=Wird mit der Zeit stärker.
+ Petals/mark/Name=Mal
+
+
+Petals/mark/FullName=Dunkles Mal
+Petals/mark/Description=Ein dunkles Mal, das sich an eine gefallene Seele bindet.
+
+Petals/rubber/Name=Gummi
+Petals/rubber/FullName=Gummi
+Petals/rubber/Description=Erhöht den erhaltenen Rückstoß.
+ Absorbiert auch Blitzschaden, der der Blume zugefügt wird.
+
+Petals/blood_stinger/Name=Stachel
+Petals/blood_stinger/FullName=Blut-Stachel
+Petals/blood_stinger/Description=Es tut wirklich weh, aber es ist sehr zerbrechlich.
+Verursacht Schaden an sich selbst beim Spawnen.
+ Petals/bur/Name=Klette
+
+
+Petals/bur/FullName=Klette
+Petals/bur/Description=Verringert die Rüstung der betroffenen Einheit. Stapelt sich nicht mit sich selbst.
+
+Petals/root/Name=Wurzel
+Petals/root/FullName=Wurzel
+Petals/root/Description=Bietet zusätzliche Rüstung, aber nur in der defensiven Position.
+ Petals/ankh/Name=Ankh
+
+
+Petals/ankh/FullName=Ankh
+Petals/ankh/Description=Ein uraltes Relikt.
+Wenn es zerstört wird, teleportiert es die Blume dorthin zurück, wo es zerstört wurde.
+ Petals/dice/Name=Würfel
+
+
+Petals/dice/FullName=Würfel
+Petals/dice/Description=Hat eine 5%ige Chance, 35x Schaden zu verursachen.
+Die Chance erhöht sich um 4% pro Glückspunkt.
+ Petals/talisman/Name=Talisman
+
+
+Petals/talisman/FullName=Talisman der Ausweichung
+Petals/talisman/Description=Eine Halskette, die es dem Träger ermöglicht, feindliche Angriffe zu antizipieren.
+
+Petals/battery/Name=Batterie
+Petals/battery/FullName=Batterie
+Petals/battery/Description=Entlädt Elektrizität, wann immer die Blume getroffen wird.
+ Petals/amulet/Name=Amulett
+
+
+Petals/amulet/FullName=Amulett
+Petals/amulet/Description=Wandelt einen Prozentsatz der Überheilung in Schilde um.
+
+Petals/compass/Name=Kompass
+Petals/compass/FullName=Kompass
+Petals/compass/Description=Dieses beschissene Ding könnte etwas Interessantes finden...
+
+Petals/disc/Name=Scheibe
+Petals/disc/FullName=Scheibe
+Petals/disc/Description=Reduziert den Schaden, der durch Kollisionen mit Mobs und Blumen erlitten wird.
+ Petals/shovel/Name=Schaufel
+
+
+Petals/shovel/FullName=Schaufel
+Petals/shovel/Description=Wird unangreifbar, kann aber für eine begrenzte Zeit keine Blütenblätter verwenden.
+
+Petals/coin/Name=Münze
+Petals/coin/FullName=Münze
+Petals/coin/Description=Die Macht des Kapitalismus zwingt dich!
+
+Petals/chip/Name=Chip
+Petals/chip/FullName=Pokerchip
+Petals/chip/Description=ALLES ODER NICHTS.
+ Petals/card/Name=Karte
+
+
+Petals/card/FullName=Karte
+Petals/card/Description=Eine Spielkarte. Wahrscheinlich markiert.
+
+Petals/moon/Name=Mond
+Petals/moon/FullName=Mondstein
+Petals/moon/Description=Dieses Ding ist so groß, dass deine Blütenblätter es stattdessen umkreisen.
+Wo hast du das überhaupt gefunden?
+ Petals/privet/Name=Liguster
+
+
+Petals/privet/FullName=Ligusterbeere
+Petals/privet/Description=Verursacht zusätzlichen {#Attribute/PoisonNoColon} Schaden basierend auf dem bestehenden {#Attribute/PoisonNoColon} Schaden pro Sekunde.
+ Petals/glass/Name=Glas
+
+
+Petals/glass/FullName=Glas
+Petals/glass/Description=Phasiert durch Feinde.
+Kann Feinden nicht öfter als in einem bestimmten Intervall Schaden zufügen.
+
+Petals/corruption/Name=Korruption
+Petals/corruption/FullName=Korruption
+Petals/corruption/Description=Korrumpiert die Seele, wodurch sie sich gegen ihre eigene Art wendet.
+ Petals/orb/Name=Kugel
+
+
+Petals/orb/FullName=Manakugel
+Petals/orb/Description=Erzeugt Mana.
+
+Petals/blueberries/Name=Heidelbeeren
+Petals/blueberries/FullName=Heidelbeeren
+Petals/blueberries/Description=Es macht poof. Jetzt mit der zusätzlichen geheimen Zutat: Blitz.
+
+Petals/magic_cotton/Name=Baumwolle
+Petals/magic_cotton/FullName=Magische Baumwolle
+Petals/magic_cotton/Description=Absorbiert den von der Blume erlittenen Schaden.
+ Petals/magic_stinger/Name=Stachel
+
+
+Petals/magic_stinger/FullName=Magischer Stachel
+Petals/magic_stinger/Description=Es tut wirklich weh, aber es ist sehr zerbrechlich.
+
+Petals/magic_leaf/Name=Blatt
+Petals/magic_leaf/FullName=Magisches Blatt
+Petals/magic_leaf/Description=Sammelt passiv Mana aus der Umgebung.
+
+Petals/magic_cactus/Name=Kaktus
+Petals/magic_cactus/FullName=Magischer Kaktus
+Petals/magic_cactus/Description=Erhöht die maximale Manakapazität.
+ Petals/magic_eye/Name=Magisches Auge
+
+
+Petals/magic_eye/FullName=Magisches Auge
+Petals/magic_eye/Description=Verbraucht die Hälfte des aktuellen Manas und verursacht Schaden basierend auf diesem Wert.
+ Petals/magic_missile/Name=Rakete
+
+
+Petals/magic_missile/FullName=Magische Rakete
+Petals/magic_missile/Description=Diese kann man tatsächlich abschießen... mit Magie.
+
+Petals/magic_stick/Name=Stock
+Petals/magic_stick/FullName=Magischer Stock
+Petals/magic_stick/Description=Ein mysteriöser Stock, der die Kräfte des Windes beschwört... mit Magie.
+ Petals/coral/Name=Koralle
+
+
+Petals/coral/FullName=Koralle
+Petals/coral/Description=Bricht beim Aufprall auseinander.
+Jedes Stück hat 50% der Werte des Vorgängers.
+
+Petals/magic_bubble/Name=Blase
+Petals/magic_bubble/FullName=Magische Blase
+Petals/magic_bubble/Description=Physik ist für die Magielosen.
+ Petals/nazar/Name=Nazar
+
+
+Petals/nazar/FullName=Nazar Amulett
+Petals/nazar/Description=Reduziert jeden Schadensfall um 98%.
+
+Petals/mimic/Name=Mimik
+Petals/mimic/FullName=Mimik
+Petals/mimic/Description=Kopiert das Blütenblatt links davon, mit derselben Seltenheit wie dieses.
+ Petals/mjolnir/Name={#Petals/mjolnir/{0:rarity:is-unique}/Name}
+
+
+Petals/mjolnir/FullName={#Petals/mjolnir/{0:rarity:is-unique}/FullName}
+Petals/mjolnir/Description={#Petals/mjolnir/{0:rarity:is-unique}/Description}
+
+Petals/mjolnir/not-unique/Name=Fragment
+Petals/mjolnir/not-unique/FullName=Fragment
+Petals/mjolnir/not-unique/Description=Vielleicht könnte dies verwendet werden, um etwas Großartiges zu schmieden?
+
+Petals/mjolnir/unique/Name=Mjölnir
+Petals/mjolnir/unique/FullName=Mjölnir
+Petals/mjolnir/unique/Description=Nur der mächtigste Hammer im Universum.
+
+Petals/mecha_missile/Name=Rakete
+Petals/mecha_missile/FullName=Mecha-Rakete
+Petals/mecha_missile/Description=Eingelockt.
+ Petals/wax/Name=Wachs
+
+
+Petals/wax/FullName=Wachs
+Petals/wax/Description=Frage nicht, wo es herkam.
+
+Petals/golden_leaf/Name=Blatt
+Petals/golden_leaf/FullName=Goldenes Blatt
+Petals/golden_leaf/Description=Ein sehr spezielles Blatt, scheint dir zu ermöglichen, deine anderen Blütenblätter noch mehr zu nutzen.
+ Petals/cog/Name=Zahnrad
+
+
+Petals/cog/FullName=Zahnrad
+Petals/cog/Description=Scheint nicht viel zu tun...
+
+Petals/monstera/Name=Monstera
+Petals/monstera/FullName=Monstera
+Petals/monstera/Description=Heilt Blumen um sich herum.
+Der Effekt lässt mit der Entfernung zum Blütenblatt nach.
+ Petals/mecha_antennae/Name=Antennen
+
+
+Petals/mecha_antennae/FullName=Mecha-Antennen
+Petals/mecha_antennae/Description=Ermöglicht deiner Blume, Feinde aus größerer Entfernung zu spüren.
+Und es hat ein blinkendes rotes Licht oben drauf.
+
+Petals/laser/Name=Laser
+Petals/laser/FullName=Laser
+Petals/laser/Description=Pew pew.
+ Petals/domino/Name=Domino
+
+
+Petals/domino/FullName=Domino
+Petals/domino/Description=Schaden hängt davon ab, wie viele Punkte es hat.
+
+Petals/bandage/Name=Bandage
+Petals/bandage/FullName=Bandage
+Petals/bandage/Description=Verwandelt die Blume bei Tod für eine begrenzte Zeit in <c val="{#Colors/undead}">Untote</c>.
+Verzögert den Tod bis zum Ablauf.
+<c val="{#Colors/damage}">Körperschaden</c> der Blume wird in dieser Zeit reduziert.
+Verhindert Wiederbelebung für einige Zeit danach.
+ Petals/crown/Name=Krone
+
+
+Petals/crown/FullName=Pharaonenkrone
+Petals/crown/Description=Spawnt <c val="{#Colors/undead}">Untote</c> Käfer, die an deiner Seite kämpfen.
+ Petals/totem/Name=Totem
+
+
+Petals/totem/FullName=Totem
+Petals/totem/Description=Gewährt Gesundheitsregeneration für eine bestimmte Dauer, nachdem ein Mob getötet wurde.
+ Petals/triangle/Name=Dreieck
+
+
+Petals/triangle/FullName=Dreieck
+Petals/triangle/Description=Jede ausgerüstete Kopie dieses Blütenblatts gewährt ihm zusätzlichen Schaden.

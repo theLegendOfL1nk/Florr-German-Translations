@@ -1,0 +1,262 @@
+Mobs/rock/Name=Stein
+Mobs/rock/Description=Ein Stein. Er macht nicht viel.
+Mobs/rock/Spawn=Etwas Bergartiges erscheint in der Ferne...
+
+Mobs/cactus/Name=Kaktus
+Mobs/cactus/Description=Vermeide es, ihn zu berühren, es tut weh.
+Mobs/cactus/Spawn=Ein Turm aus Dornen erhebt sich aus dem Sand...
+
+Mobs/ladybug/Name=Marienkäfer
+Mobs/ladybug/Description=Süß und harmlos.
+
+Mobs/bee/Name=Biene
+Mobs/bee/Description=Sie sticht. Berühre sie nicht.
+
+Mobs/ant_baby/Name=Baby-Ameise
+Mobs/ant_baby/Description=Schwach und wehrlos, aber mit großen Träumen.
+
+Mobs/ant_worker/Name=Arbeiter-Ameise
+Mobs/ant_worker/Description=Sie ist etwas launisch, wahrscheinlich weil sie die ganze Zeit arbeitet.
+
+Mobs/ant_soldier/Name=Soldaten-Ameise
+Mobs/ant_soldier/Description=Sie hat Flügel und ist bereit, sie zu benutzen.
+
+Mobs/ant_queen/Name=Ameisenkönigin
+Mobs/ant_queen/Description=Du musst etwas wirklich Schlimmes getan haben, wenn sie dich jagt.
+
+Mobs/ant_hole/Name=Ameisenloch
+Mobs/ant_hole/Description=Ameisen gehen hinein und kommen heraus.
+
+Can't explain that.
+
+Mobs/beetle/Name=Käfer
+Mobs/beetle/Description=Er ist hungrig und Blumen sind sein Lieblingsessen.
+
+Mobs/hornet/Name=Hornisse
+Mobs/hornet/Description=Diese sind nicht ganz so nett wie die kleinen Bienen.
+
+Mobs/hornet/Spawn=Ein großer gelber Fleck taucht in der Ferne auf...
+
+Mobs/centipede/Name=Hundertfüßer
+Mobs/centipede/Description=Er ist einfach da und macht sein Ding.
+
+Mobs/centipede_body/Name=Hundertfüßer
+Mobs/centipede_body/Description=Er ist einfach da und macht sein Ding.
+
+Mobs/centipede_evil/Name=Hundertfüßer
+Mobs/centipede_evil/Description=Dieser liebt Blumen.
+
+Mobs/centipede_evil_body/Name=Hundertfüßer
+Mobs/centipede_evil_body/Description=Dieser liebt Blumen.
+
+Mobs/centipede_desert/Name=Hundertfüßer
+Mobs/centipede_desert/Description=Muss schnell gehen.
+
+Mobs/centipede_desert_body/Name=Hundertfüßer
+Mobs/centipede_desert_body/Description=Muss schnell gehen.
+
+Mobs/square/Name=Quadrat
+Mobs/square/Description=Diese Form... sie kommt mir bekannt vor...
+
+Mobs/ladybug_dark/Name=Marienkäfer
+Mobs/ladybug_dark/Description=Süß und harmlos... wenn man ihn nicht provoziert.
+
+Mobs/ladybug_shiny/Name=Marienkäfer
+Mobs/ladybug_shiny/Description=Glänzend, süß und meistens harmlos.
+
+Mobs/spider/Name=Spinne
+Mobs/spider/Description=Gruselig.
+
+Mobs/scorpion/Name=Skorpion
+Mobs/scorpion/Description=ER STICHT!
+
+Mobs/fire_ant_soldier/Name=Soldaten-Feuerameise
+Mobs/fire_ant_soldier/Description=Diese Ameise steht in Flammen.
+
+Mobs/fire_ant_burrow/Name=Feuerameisen-Bau
+Mobs/fire_ant_burrow/Description=Was könnte hier drin sein?
+
+Mobs/sandstorm/Name=Sandsturm
+Mobs/sandstorm/Description=Darude (1999)
+
+Mobs/bubble/Name=Blase
+Mobs/bubble/Description=Plopp
+
+Mobs/bumble_bee/Name=Hummel
+Mobs/bumble_bee/Description=MUSS RENNEN.
+
+Mobs/shell/Name=Muschel
+Mobs/shell/Description=Keine Werbung.
+
+Mobs/starfish/Name=Seestern
+Mobs/starfish/Description=Sein Name ist Patrick.
+
+Mobs/crab/Name=Krabbe
+Mobs/crab/Description=Mr. Krabbe.
+
+Mobs/jellyfish/Name=Qualle
+Mobs/jellyfish/Description=Macht die leckerste Marmelade.
+
+Mobs/jellyfish/Spawn=Du hörst Blitzeinschläge aus weiter Ferne...
+
+Mobs/digger/Name=Bagger
+Mobs/digger/Description=Falsches Spiel, Kumpel.
+
+Mobs/sponge/Name=Schwamm
+Mobs/sponge/Description=Bob.
+
+Mobs/leech/Name=Blutegel
+Mobs/leech/Description=Schlürf schlürf.
+
+Mobs/leech_body/Name=Blutegel
+Mobs/leech_body/Description=Schlürf schlürf.
+
+Mobs/dandelion/Name=Löwenzahn
+Mobs/dandelion/Description=Puschelig.
+
+Mobs/fire_ant_baby/Name=Baby-Feuerameise
+Mobs/fire_ant_baby/Description=Diese Ameise steht in Flammen.
+
+Mobs/fire_ant_worker/Name=Arbeiter-Feuerameise
+Mobs/fire_ant_worker/Description=Diese Ameise steht in Flammen.
+
+Mobs/fire_ant_queen/Name=Königin-Feuerameise
+Mobs/fire_ant_queen/Description=Diese Ameise steht in Flammen.
+
+Mobs/ant_egg/Name=Ameisenei
+Mobs/ant_egg/Description=Noch keine Ameise, aber vielleicht bald.
+
+Mobs/fire_ant_egg/Name=Feuerameisenei
+Mobs/fire_ant_egg/Description=Diese Ameise steht noch nicht in Flammen.
+
+Mobs/fly/Name=Fliege
+Mobs/fly/Description=Hzzzzzzzzzzzz.
+
+Mobs/leafbug/Name=Blattkäfer
+Mobs/leafbug/Description=Es ist kein Blatt, aber es ist ein Käfer.
+
+Mobs/mantis/Name=Mantis
+Mobs/mantis/Description=Du solltest beten, dass du nicht zum Abendessen wirst.
+
+Mobs/termite_baby/Name=Baby-Termite
+Mobs/termite_baby/Description=Schwach und wehrlos, aber mit großen Träumen.
+Diese Kreaturen scheinen irgendwie verbunden zu sein.
+
+Mobs/termite_worker/Name=Arbeiter-Termite
+Mobs/termite_worker/Description=Sie ist etwas launisch, wahrscheinlich weil sie die ganze Zeit arbeitet.
+Diese Kreaturen scheinen irgendwie verbunden zu sein.
+
+Mobs/termite_soldier/Name=Soldaten-Termite
+Mobs/termite_soldier/Description=Sie hat Flügel und ist bereit, sie zu benutzen.
+Diese Kreaturen scheinen irgendwie verbunden zu sein.
+
+Mobs/termite_overmind/Name=Termiten-Oberhaupt
+Mobs/termite_overmind/Description=Der, der alles überwacht.
+
+Mobs/termite_mound/Name=Termitenhügel
+Mobs/termite_mound/Description=Termiten gehen hinein und kommen heraus. Kann man nicht erklären.
+
+Mobs/termite_egg/Name=Termitenei
+Mobs/termite_egg/Description=Noch keine Termite, aber vielleicht bald.
+
+Mobs/bush/Name=Busch
+Mobs/bush/Description=Unterschätze mich nicht.
+
+Mobs/roach/Name=Kakerlake
+Mobs/roach/Description=Muss SCHNELL gehen... bis sie müde werden.
+
+Mobs/moth/Name=Motte
+Mobs/moth/Description=Leicht zu erschrecken, sei nett.
+
+Mobs/firefly/Name=Glühwürmchen
+Mobs/firefly/Description=Oooooh glänzend.
+Mobs/firefly/Spawn=Ein helles Licht ist am Horizont zu sehen...
+
+Mobs/beetle_hel/Name=Käfer
+Mobs/beetle_hel/Description=Geißel, die in der anderen Ebene spawnt.
+
+Mobs/beetle_hel/Spawn=Du spürst unheilvolle Schwingungen, die aus einem anderen Reich kommen...
+
+Mobs/wasp/Name=Wespe
+Mobs/wasp/Description=Sie sind WÜTEND.
+
+Mobs/dummy/Name=Zielattrappe
+Mobs/dummy/Description=Wie hast du das in deiner Galerie?
+
+Mobs/spider_hel/Name=Spinne
+Mobs/spider_hel/Description=Geißel, die in der anderen Ebene spawnt.
+Mobs/spider_hel/Spawn=Du spürst unheilvolle Schwingungen, die aus einem anderen Reich kommen...
+
+Mobs/centipede_hel/Name=Hundertfüßer
+Mobs/centipede_hel/Description=Geißel, die in der anderen Ebene spawnt.
+
+Mobs/centipede_hel/Spawn=Du spürst unheilvolle Schwingungen, die aus einem anderen Reich kommen...
+
+Mobs/centipede_hel_body/Name=Hundertfüßer
+Mobs/centipede_hel_body/Description=Geißel, die in der anderen Ebene spawnt.
+
+Mobs/centipede_hel_body/Spawn=Du spürst unheilvolle Schwingungen, die aus einem anderen Reich kommen...
+
+Mobs/wasp_hel/Name=Wespe
+Mobs/wasp_hel/Description=Geißel, die in der anderen Ebene spawnt.
+
+Mobs/wasp_hel/Spawn=Du spürst unheilvolle Schwingungen, die aus einem anderen Reich kommen...
+
+Mobs/trader/Name=Händler
+Mobs/trader/Description=
+
+Mobs/gambler/Name=Spieler
+Mobs/gambler/Description=Das kann dir auch passieren.
+
+Mobs/gambler/Spawn=Du hörst jemanden leise flüstern... "nur... noch ein Spiel..."
+
+Mobs/oracle/Name=Orakel
+Mobs/oracle/Description=
+
+Mobs/firefly_magic/Name=Glühwürmchen
+Mobs/firefly_magic/Description=Dieses hat etwas Magisches an sich.
+
+Mobs/titan/Name=Titan
+Mobs/titan/Description=
+
+Mobs/beetle_nazar/Name=Käfer
+Mobs/beetle_nazar/Description=Dieser hat ein anderes Muster... was bedeutet das?
+
+Mobs/worm/Name=Wurm
+Mobs/worm/Description=Er soll Dreck fressen, aber dieser frisst Blumen.
+
+Mobs/worm_guts/Name=Wurm-Innereien
+Mobs/worm_guts/Description=Du sollst diesen Text nicht sehen.
+
+I'm calling the police.
+
+Mobs/mecha_flower/Name=Mecha-Blume
+Mobs/mecha_flower/Description=Jemand hat diese mechanischen Blumen gemacht... Was könnte das bedeuten?
+
+Mobs/wasp_mecha/Name=Wespe
+Mobs/wasp_mecha/Description=Sie sind MECHA WÜTEND.
+
+Mobs/spider_mecha/Name=Spinne
+Mobs/spider_mecha/Description=Mecha Gruselig.
+
+Mobs/leafbug_shiny/Name=Blattkäfer
+Mobs/leafbug_shiny/Description=Dieser hat eine besondere Farbe...
+
+Mobs/crab_mecha/Name=Krabbe
+Mobs/crab_mecha/Description=Dr. Krabbe.
+
+Mobs/assembler/Name=Assembler
+Mobs/assembler/Description=
+
+Mobs/barrel/Name=Fass
+Mobs/barrel/Description=Unter keinen Umständen darf dieses Ding verschüttet werden.
+Wir können in diesem Monat kein weiteres mutiertes Insekt riskieren.
+
+Mobs/beetle_mummy/Name=Käfer
+Mobs/beetle_mummy/Description=Dieser scheint, als sollte er nicht am Leben sein...
+
+Mobs/beetle_pharaoh/Name=Käfer
+Mobs/beetle_pharaoh/Description=Das Ding auf seinem Kopf sieht wertvoll aus... Wir sollten es stehlen.
+
+Mobs/tomb/Name=Grab
+Mobs/tomb/Description=Huh, was könnte hier drin sein?
